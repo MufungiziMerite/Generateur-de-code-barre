@@ -1,0 +1,10 @@
+{
+  "name": "itss/barcode-generator",
+  "description": "Generateur de codes-barres Code 128 avec PNG individuels et planche A4 PDF",
+  "type": "project",
+  "require": {
+    "php": ">=8.0",
+    "picqer/php-barcode-generator": "2.4.0",
+    "setasign/fpdf": "^1.8"
+  }
+}
